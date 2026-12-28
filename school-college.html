@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CGPA Lab: School and College tutoring</title>
-<meta name="description" content="Concept-first tutoring in Physics, Math, Higher Math and ICT for school (Class 9-10) and college (Class 11-12) students. Online, or offline within Bashundhara R/A.">
+<meta name="description" content="Concept-first, Bangla medium tutoring for Class 5 to 12 in Bashundhara: Math, Higher Math, Physics, ICT, Science, English and General Science. Online, or offline within Bashundhara R/A.">
 <meta property="og:title" content="CGPA Lab: School and College tutoring">
-<meta property="og:description" content="Physics, Math, Higher Math and ICT for Class 9 to 12. Online, or offline within Bashundhara R/A.">
+<meta property="og:description" content="Class 5 to 12, Bangla medium. Math, Higher Math, Physics, ICT, Science, English, General Science. Online, or offline within Bashundhara R/A.">
 <meta property="og:image" content="https://cgpalab.github.io/assets/share.png">
 <meta property="og:url" content="https://cgpalab.github.io/school-college.html">
 <link rel="icon" href="assets/logo.png">
@@ -36,7 +36,8 @@ nav a{text-decoration:none;opacity:.85}
 nav a:hover{opacity:1;color:var(--yellow)}
 .lang{border:2px solid var(--line);background:none;color:var(--paper);border-radius:999px;padding:6px 14px;font:600 14px Inter,'Hind Siliguri',sans-serif;cursor:pointer}
 .lang:hover{border-color:var(--yellow)}
-@media(max-width:760px){nav a{display:none}}
+.chg .sh{display:none}.logo{white-space:nowrap}
+@media(max-width:760px){nav a{display:none}nav a.chg{display:inline;font-size:14px}nav{gap:12px}.chg .lg{display:none}.chg .sh{display:inline}}
 .hero{background:var(--ink);color:var(--paper);padding:72px 0 80px}
 .eyebrow{color:var(--yellow);font:700 14px Inter,sans-serif;letter-spacing:3px;text-transform:uppercase}
 html.bn .eyebrow{letter-spacing:0;font-size:16px}
@@ -91,8 +92,8 @@ footer a{color:var(--yellow)}
   <div class="wrap">
     <a class="logo" href="index.html">CGPA <span>Lab</span></a>
     <nav>
-      <a href="index.html"><span class="en-t">University</span><span class="bn-t">বিশ্ববিদ্যালয়</span></a>
-      <a class="on" href="school-college.html"><span class="en-t">School &amp; College</span><span class="bn-t">স্কুল ও কলেজ</span></a>
+      <a href="#subjects"><span class="en-t">Subjects</span><span class="bn-t">বিষয়</span></a>
+      <a class="chg" href="index.html"><span class="lg"><span class="en-t">Change: University / School</span><span class="bn-t">বদলান: বিশ্ববিদ্যালয় / স্কুল</span></span><span class="sh">⇄ <span class="en-t">Change</span><span class="bn-t">বদলান</span></span></a>
       <a href="#faq"><span class="en-t">FAQ</span><span class="bn-t">প্রশ্নোত্তর</span></a>
       <a href="https://www.facebook.com/profile.php?id=61596587356382" target="_blank" rel="noopener">Facebook</a>
       <button class="lang" id="lang" type="button" aria-label="Switch language">বাংলা</button>
@@ -103,23 +104,39 @@ footer a{color:var(--yellow)}
 <main id="top">
 <section class="hero">
   <div class="wrap">
-    <div class="eyebrow"><span class="en-t">School &amp; College · Class 9 to 12</span><span class="bn-t">স্কুল ও কলেজ · ক্লাস ৯ থেকে ১২</span></div>
+    <div class="eyebrow"><span class="en-t">School &amp; College · Class 5 to 12 · Bangla medium</span><span class="bn-t">স্কুল ও কলেজ · ক্লাস ৫ থেকে ১২ · বাংলা মাধ্যম</span></div>
     <h1><span class="en-t">Learn it from the basics.</span><span class="bn-t">গোড়া থেকে, বুঝে শেখা।</span></h1>
-    <p class="lead"><span class="en-t">Careful, concept-first tutoring for school (Class 9-10) and college (Class 11-12) students in Bashundhara.</span><span class="bn-t">বসুন্ধরায় স্কুল (ক্লাস ৯-১০) ও কলেজের (ক্লাস ১১-১২) শিক্ষার্থীদের জন্য যত্ন নিয়ে, কনসেপ্ট বুঝিয়ে পড়ানো।</span></p>
+    <p class="lead"><span class="en-t">Careful, concept-first tutoring for school (Class 5 to 10, SSC) and college (HSC) students in Bashundhara.</span><span class="bn-t">বসুন্ধরায় স্কুল (ক্লাস ৫ থেকে ১০, এসএসসি) ও কলেজের (এইচএসসি) শিক্ষার্থীদের জন্য যত্ন নিয়ে, কনসেপ্ট বুঝিয়ে পড়ানো।</span></p>
     <div class="chips">
       <span class="chip"><span class="en-t">Physics</span><span class="bn-t">পদার্থবিজ্ঞান</span></span>
       <span class="chip"><span class="en-t">Math</span><span class="bn-t">গণিত</span></span>
       <span class="chip"><span class="en-t">Higher Math</span><span class="bn-t">উচ্চতর গণিত</span></span>
       <span class="chip">ICT</span>
+      <span class="chip"><span class="en-t">Science</span><span class="bn-t">বিজ্ঞান</span></span>
+      <span class="chip"><span class="en-t">English</span><span class="bn-t">ইংরেজি</span></span>
+      <span class="chip"><span class="en-t">General Science</span><span class="bn-t">সাধারণ বিজ্ঞান</span></span>
     </div>
     <div class="btns">
       <a class="btn y" href="https://www.facebook.com/profile.php?id=61596587356382" target="_blank" rel="noopener"><span class="en-t">Message us on Facebook</span><span class="bn-t">ফেসবুকে মেসেজ দিন</span> →</a>
-      <a class="btn o" href="index.html"><span class="en-t">University crash courses</span><span class="bn-t">বিশ্ববিদ্যালয়ের ক্র্যাশ কোর্স</span></a>
+      <a class="btn o" href="#subjects"><span class="en-t">See subjects by class</span><span class="bn-t">ক্লাস অনুযায়ী বিষয় দেখুন</span></a>
     </div>
     <div class="facts">
-      <div><span class="en-t">School · Class 9-10</span><span class="bn-t">স্কুল · ক্লাস ৯-১০</span></div>
-      <div><span class="en-t">College · Class 11-12</span><span class="bn-t">কলেজ · ক্লাস ১১-১২</span></div>
+      <div><span class="en-t">School · Class 5 to 10, SSC</span><span class="bn-t">স্কুল · ক্লাস ৫ থেকে ১০, এসএসসি</span></div>
+      <div><span class="en-t">College · HSC (Class 11-12)</span><span class="bn-t">কলেজ · এইচএসসি (ক্লাস ১১-১২)</span></div>
       <div><span class="en-t">Online, or offline within Bashundhara R/A</span><span class="bn-t">অনলাইনে, অথবা বসুন্ধরা আ/এ-এর মধ্যে অফলাইনে</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="subjects">
+  <div class="wrap">
+    <h2><span class="en-t">Subjects by class</span><span class="bn-t">ক্লাস অনুযায়ী বিষয়</span></h2>
+    <p class="sub"><span class="en-t">All classes are Bangla medium.</span><span class="bn-t">সব ক্লাস বাংলা মাধ্যম।</span></p>
+    <div class="grid g4">
+      <div class="card"><div class="n">5-8</div><h3><span class="en-t">Class 5 to 8</span><span class="bn-t">ক্লাস ৫ থেকে ৮</span></h3><p><span class="en-t">Math, Science, English</span><span class="bn-t">গণিত, বিজ্ঞান, ইংরেজি</span></p></div>
+      <div class="card"><div class="n">9-10</div><h3><span class="en-t">Class 9-10, SSC (Science)</span><span class="bn-t">ক্লাস ৯-১০, এসএসসি (বিজ্ঞান)</span></h3><p><span class="en-t">Math, Higher Math, Physics, ICT</span><span class="bn-t">গণিত, উচ্চতর গণিত, পদার্থবিজ্ঞান, আইসিটি</span></p></div>
+      <div class="card"><div class="n">9-10</div><h3><span class="en-t">Class 9-10, SSC (Commerce, Arts)</span><span class="bn-t">ক্লাস ৯-১০, এসএসসি (ব্যবসায় শিক্ষা, মানবিক)</span></h3><p><span class="en-t">General Science, Math, ICT</span><span class="bn-t">সাধারণ বিজ্ঞান, গণিত, আইসিটি</span></p></div>
+      <div class="card"><div class="n">HSC</div><h3><span class="en-t">HSC (Science)</span><span class="bn-t">এইচএসসি (বিজ্ঞান)</span></h3><p><span class="en-t">Physics, Higher Math, ICT</span><span class="bn-t">পদার্থবিজ্ঞান, উচ্চতর গণিত, আইসিটি</span></p></div>
     </div>
   </div>
 </section>
@@ -143,7 +160,7 @@ footer a{color:var(--yellow)}
   <div class="wrap">
     <h2><span class="en-t">Questions</span><span class="bn-t">প্রশ্নোত্তর</span></h2>
     <p class="sub"></p>
-    <details><summary><span class="en-t">Which subjects do you teach?</span><span class="bn-t">কোন কোন বিষয় পড়ান?</span></summary><p><span class="en-t">Physics, Math, Higher Math and ICT, for Class 9-10 and Class 11-12.</span><span class="bn-t">পদার্থবিজ্ঞান, গণিত, উচ্চতর গণিত ও ICT, ক্লাস ৯-১০ এবং ক্লাস ১১-১২-এর জন্য।</span></p></details>
+    <details><summary><span class="en-t">Which subjects do you teach?</span><span class="bn-t">কোন কোন বিষয় পড়ান?</span></summary><p><span class="en-t">Class 5 to 8: Math, Science and English. Class 9-10 and SSC: Math, Higher Math, Physics and ICT (Science), or General Science, Math and ICT (Commerce, Arts). HSC: Physics, Higher Math and ICT.</span><span class="bn-t">ক্লাস ৫ থেকে ৮: গণিত, বিজ্ঞান ও ইংরেজি। ক্লাস ৯-১০ ও এসএসসি: গণিত, উচ্চতর গণিত, পদার্থবিজ্ঞান ও আইসিটি (বিজ্ঞান), অথবা সাধারণ বিজ্ঞান, গণিত ও আইসিটি (ব্যবসায় শিক্ষা, মানবিক)। এইচএসসি: পদার্থবিজ্ঞান, উচ্চতর গণিত ও আইসিটি।</span></p></details>
     <details><summary><span class="en-t">Are classes online or offline?</span><span class="bn-t">ক্লাস অনলাইনে না অফলাইনে?</span></summary><p><span class="en-t">Both. Offline classes are within Bashundhara R/A. Outside Bashundhara, classes are online.</span><span class="bn-t">দুটোই। অফলাইন ক্লাস বসুন্ধরা আ/এ-এর মধ্যে। বসুন্ধরার বাইরে হলে ক্লাস অনলাইনে।</span></p></details>
     <details><summary><span class="en-t">What is the fee?</span><span class="bn-t">ফি কত?</span></summary><p><span class="en-t">It depends on the class, the subjects and the number of days per week. Please message us and we will tell you.</span><span class="bn-t">ক্লাস, বিষয় এবং সপ্তাহে কয় দিন পড়ানো হবে, তার ওপর নির্ভর করে। মেসেজ দিলে জানিয়ে দেওয়া হবে।</span></p></details>
   </div>
@@ -152,7 +169,7 @@ footer a{color:var(--yellow)}
 
 <footer>
   <div class="wrap">
-    <div><b style="color:var(--paper)">CGPA Lab</b><br><span class="en-t">Run by a freelance tutor. Not affiliated with any university.</span><span class="bn-t">একজন ফ্রিল্যান্স টিউটর পরিচালিত। কোনো বিশ্ববিদ্যালয়ের সাথে সম্পর্কিত নয়।</span></div>
+    <div><b style="color:var(--paper)">CGPA Lab</b><br><span class="en-t">Run by a freelance tutor. Not affiliated with any school, college or university.</span><span class="bn-t">একজন ফ্রিল্যান্স টিউটর পরিচালিত। কোনো স্কুল, কলেজ বা বিশ্ববিদ্যালয়ের সাথে সম্পর্কিত নয়।</span></div>
     <div><span class="en-t">Questions:</span><span class="bn-t">প্রশ্ন:</span> <a href="mailto:emiliafisher13@gmail.com">emiliafisher13@gmail.com</a><br><span class="en-t">or message the</span><span class="bn-t">অথবা</span> <a href="https://www.facebook.com/profile.php?id=61596587356382" target="_blank" rel="noopener"><span class="en-t">CGPA Lab Facebook page</span><span class="bn-t">CGPA Lab ফেসবুক পেজে</span></a><span class="bn-t"> মেসেজ দিন</span></div>
   </div>
 </footer>
